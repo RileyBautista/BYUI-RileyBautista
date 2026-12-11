@@ -1,0 +1,50 @@
+:root {
+    --primary-color: #253E67;
+    --secondary-color: #FFFCF0;
+    --accent1: #D99B26;
+    --accent2: #1A191F;
+}
+
+.montserrat-normal {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+a {
+    margin: 5px;
+}
+
+a:link {
+    text-decoration: none;
+    color: var(--secondary-color);
+}
+
+a:hover {
+    text-decoration: none;
+    color: var(--accent1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    place-items: center;
+    padding: 1rem;
+    -ms-flex-align: center;
+    background-color: var(--primary-color);
+    position: absolute;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+#nav-links {
+    color: var(--secondary-color);
+    font-family: Montserrat;
+}
+
+#nav-wrapper {
+    width: 50%;
+    color: var(--secondary-color);
+    font-family: Montserrat;
+}
