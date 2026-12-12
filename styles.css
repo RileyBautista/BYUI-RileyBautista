@@ -82,7 +82,7 @@ nav {
     color: var(--primary-color)
 }
 
-#about-me {
+.web-section {
     display: flex;
     justify-content: space-evenly;
     align-items: center; 
@@ -92,12 +92,12 @@ nav {
     color: var(--secondary-color)
 }
 
-#about-me-subsection {
+.subsection {
     flex: 1; 
     padding: 20px;
 }
 
-#about-me-subsection img {
+.subsection img {
     width: 100%;
     max-width: 400px; 
     height: auto; 
@@ -107,7 +107,7 @@ nav {
 }
 
 @media (max-width: 768px) {
-    #about-me {
+    .web-section {
         flex-direction: column;
         text-align: center;
     }
@@ -120,4 +120,48 @@ nav {
     padding:10px;
     align-content: center;
     justify-content: center;
+}
+
+.oyfr-section {
+    display: flex;
+    justify-content: sace-evenl;
+    align-items: start; 
+    padding: 2rem;
+    gap: 2rem;
+    background-color: var(--secondary-color);
+    color: var(--primary-color)
+}
+
+.moser {
+    background-color: #003667;
+}
+
+.oyfr {
+    background-color: var(--secondary-color);
+    color: var(--primary-color)   
+}
+
+.oyfr a {
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+    padding: 10px;
+    margin-left:-0.5px;
+    border-radius: 5px;
+}
+
+.moser img {
+    border-color: #FFFFFF;
+    border-width: 5px;
+    border-style:solid;
+}
+
+.oyfr a:hover {
+    color: var(--primary-color);
+    background-color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.bsg {
+    background-color: #c1121f;
+    color: #FFFFFF;
 }
