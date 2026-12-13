@@ -228,3 +228,12 @@ footer {
     border-radius: 8px;
     width:40rem;
 }
+
+button {
+    padding:10px;
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    border-style: solid;
+    border-color: var(--secondary-color);
+    color: var(--secondary-color)
+}
