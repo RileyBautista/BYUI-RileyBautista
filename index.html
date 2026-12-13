@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage</title>
+    <script src="script.js" defer></script>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="normalize.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +19,7 @@
         <div id="nav-links">
             <a href="/index.html">Home</a>
             <a href="/projects.html">Projects</a>
-            <button>Contact Me</button>
+            <button id="contact-me-button">Contact Me</button>
         </div>
     </nav>
     <main>
@@ -108,5 +109,12 @@
     <footer>
         <p>Website for WDD131, Dynamic Web Fundamentals at BYU-Idaho!</p>
     </footer>
+    <dialog id="contact-dialog">
+        <div id="contact-div">
+            <h2>Contact Me</h2>
+            <p>If you would like to contact me, please email me at rbautista@duck.com</p>
+            <button id="close-dialog-button" onclick="document.getElementById('contact-dialog').close();">Close</button>
+        </div>
+    </dialog>
 </body>
 </html>
