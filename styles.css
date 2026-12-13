@@ -149,6 +149,20 @@ nav {
     border-radius: 5px;
 }
 
+.moser a {
+    color: var(--primary-color);
+    background-color: var(--secondary-color);
+    padding: 10px;
+    margin-left:-0.5px;
+    border-radius: 5px;
+}
+
+.moser a:hover {
+    color: var(--secondary-color);
+    background-color: #003667;
+    border: 1px solid var(--secondary-color);
+}
+
 .moser img {
     border-color: #FFFFFF;
     border-width: 5px;
@@ -164,4 +178,53 @@ nav {
 .bsg {
     background-color: #c1121f;
     color: #FFFFFF;
+}
+
+.bsg a {
+    color: #c1121f;
+    background-color: var(--secondary-color);
+    padding: 10px;
+    margin-left:-0.5px;
+    border-radius: 5px;
+}
+
+.bsg a:hover {
+    color: var(--secondary-color);
+    background-color: #c1121f;
+    border: 1px solid var(--secondary-color);
+}
+
+#hero-image-projects {
+    width:100%;
+    object-fit: cover;
+    height:300px;
+}
+
+.projects-list {
+    background-color:var(--secondary-color);
+    margin-top: -10px;
+}
+
+footer {
+    border-top: var(--accent1);
+    border-top-style: dotted;
+    text-align: center;
+    background-color: var(--primary-color);
+    padding:10px;
+    color: var(--secondary-color)
+}
+
+.certifications {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.cred-card {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    width:40rem;
 }
